@@ -1,10 +1,10 @@
 ##  **Welcome to the RESTful-API wiki!**
 
 ### *REpresentational State Transfer API*
- 1. GET: Retrieve resources
- 1. POST: Create resources
- 1. PUT: Update resources
- 1. DELETE: Delete resources
+ 1. **GET**: Retrieve resources
+ 1. **POST**: Create resources
+ 1. **PUT**: Update resources
+ 1. **DELETE**: Delete resources
 
 * Framework: Laravel 
 * Requests: PHP, VScode, Postman, Wamp, GitBash 
